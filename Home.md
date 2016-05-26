@@ -12,16 +12,16 @@ owner 是个超轻量 java 库（jar包）， 旨在摒弃 properties 文件的�
 * 灵活：选择你需要的功能，屏蔽你不需要的；容易上手，具有丰富的文档 
 
 #目录
-- <a href="#owner">owner 是什么</a>
-- <a href="#install">安装</a>
+- [owner 是什么](https://github.com/cyfonly/owner/wiki/overview)
+- [安装](https://github.com/cyfonly/owner/wiki/install)
 	+ <a href="#maven">maven</a>
 	+ <a href="#java8">java 8</a>
-- <a href="#baseuse">基本用法</a>
+- [基本用法](https://github.com/cyfonly/owner/wiki/basic_usage)
 	+ <a href="#mapping">映射机制</a>
 	+ <a href="#useconfig">使用 Config 对象</a>
 	+ <a href="#useano">使用 @DefaultValue 和 @Key 注解</a>
 	+ <a href="#notdefi">未定义属性</a>
-- <a href="#feature">功能特性</a>
+- [功能特性](https://github.com/cyfonly/owner/wiki/features)
 	+ <a href="#loadstra">加载策略</a>
 	+ <a href="#import">引用属性</a>
 	+ <a href="#param">参数化属性</a>
