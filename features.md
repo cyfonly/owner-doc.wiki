@@ -14,7 +14,8 @@
 	+ <a href="#singleton">单例</a>
   
 
-<a id="feature">1</a>  
+  
+
 
 > 简单的事情就应该是简单的，复杂的事情就应该是可能的。  
 > 　　　　　　　　　　　　—— 天才计算机大师 艾伦.凯 
@@ -172,7 +173,7 @@ public static void main(String[] args) {
   
 在上例中，用户指定的 properties 文件将会重写通过 @Sources 注解加载的 properties 文件中的同名属性。很多命令行工具会使用这种方式，它允许用户在命令行中重写默认配置。（这仅针对1.0.3.1及更高级的版本，在1.0.3.1版本之前引用属性优先级比从 properties 文件中加载的要低。这在1.0.3.1作出改变，并将在以后的版本中都采用这种方式）  
   
-###<a id="param">参数化属性</a>
+###参数化属性
 owner 另外一个杰出的特性，就是它允许在方法接口上提供参数。属性值应当遵循 java.util.Formatter 类指定的位置计数规则。  
   
 ```
@@ -207,7 +208,7 @@ public interface Sample extends Config {
 }
 ```  
   
-###<a id="typeconvert">类型转换</a>
+###类型转换
 owner API 支持原始类型和枚举类型的属性转换。当你定义映射接口时，你可以使用广泛的返回类型，并且他们会自动从 String 类型转换成原始类型或者枚举类型。  
   
 ```
@@ -405,7 +406,7 @@ owner API支持的自动转换类型包括：
    
 你也可以通过使用这个 static 方法 PropertyEditorManager.registerEditor() 注册你自定义的 PropertyEditor 把文本属性转换成你的业务对象。请查看 PropertyEditorSupport ，它将对你实现一个 [PropertyEditor](http://docs.oracle.com/javase/7/docs/api/java/beans/PropertyEditorSupport.html) 很有帮助。  
   
-###<a id="variextend">变量扩展</a>  
+###变量扩展
 有时候从另外一个属性扩展到其他属性是很有用的，我们来看看下面的 properties 文件：  
   
 ```
@@ -568,7 +569,7 @@ assertNull("mypass2", cfg.password());
   
 通过这种方式，你就可以选择使用哪个环境的配置。  
   
-###<a id="reload">重加载和热重载</a>  
+###重加载和热重载  
 owner 支持程序重加载，也支持自动热重载。实现热重载有两种方式：同步和异步。  
   
 #####程序化重加载  
@@ -728,7 +729,7 @@ $ java -classpath \
   
 然后可以更改程序所指示的文件，以查看所反映的更改和被截取的重载事件。  
   
-###<a id="access">可访问性和可变性</a>  
+###可访问性和可变性  
   
 默认情况下，owner 创建的对象是不可改变的且重视信息隐藏。这就意味着一点配置对象被创建它的属性就不能被改变了，并且不能被属性映射方法外的其他方式所访问。  
   
@@ -782,7 +783,7 @@ cfg.store(new FileOutputStream(tmp), "no comments");
   
 正如你看到的，Accessible  不局限于 getProperty() ，它还提供了 list()、store()等操作。  
   
-###<a id="debug">调试</a>  
+###调试  
 在 owner API 中我们保留了对 properties 文件的调试方式。  
   
 ####toString() 方法  
@@ -841,7 +842,7 @@ ServerConfig cfg = ConfigFactory.create(ServerConfig.class);
 cfg.list(System.out); // list() is defined in Accessible interface
 ```
   
-###<a id="forbit">禁用功能</a>  
+###禁用功能  
 由于某些原因你可能想禁用 owner 的一些特性，比如你想自己实现变量扩展，你会想禁用 owner 自身提供的变量扩展特性。这可以通过 @DisabledFeature 注解来实现。  
   
 @DisabledFeature 注解能同时指定多个特性，可以在接口层面和方法层面使用。  
@@ -861,7 +862,7 @@ public interface SampleConfig extends Config {
   
 上面的例子中 String hello(String name) 将会返回 "Hello %s, welcome on ${planet}!"，忽略参数传递。  
   
-###<a id="factory">配置工厂</a>  
+###配置工厂  
 由于大多数事情都是通过注解来完成，所以在 owner 中并没有太多配置。  
   
 有人曾问过：我想在运行时确定资源位置，这可能吗？简单的回答是没有，即使有一些选择来解决这个限制。但是最后，我们同意增加一些配置属性来配置 owner 的 ConfigFactory。以下面的例子来说明：  
@@ -901,7 +902,7 @@ ConfigFactory.setProperty("myurl", "http://somewhere.com/conf.properties");
 MyConfig cfg = ConfigFactory.create(MyConfig.class);
 ```
   
-###<a id="xml">XML支持</a>  
+###XML支持  
   
 JDK 1.5之后 java 属性支持 XML 格式（通过 loadFromXML() 和 storeToXML()），而 owner 也没有理由不提供 XML 支持。事实上，owner 甚至做的更好。  
   
@@ -984,7 +985,7 @@ interface ServerConfig extends Config {
   
 假如你想把一个 Config 对象存储到 XML 文件中，你需要了解 Accessible 接口中的 storeToXML 方法。  
   
-###<a id="event">事件支持</a>  
+###事件支持  
   
 热加载是个很酷的功能，然而如果能知道哪些属性值发生了变化将会更有趣，这样你就可以重新配置受影响的 services 即可。owner 实现了一个功能丰富的事件系统，使你了解什么时候执行了重加载，什么时候属性改变了，并且让你验证新的值是否适应你的应用要求，假如不符合，你就可以进行回滚这个属性（或整个属性集合）的变化。  
   
@@ -1178,7 +1179,7 @@ assertNull(cfg.nullsByDefault());
   
 以上所讲的事件通知机制允许用户进行一些基本校验，将来会提供一个更简单、更强大的校验机制，而事件机制将会其底层支撑。  
   
-###<a id="singleton">单例</a>  
+###单例  
   
 把配置设计成单例对于应用程序来说是很有意义的。  
   
