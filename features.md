@@ -1,17 +1,17 @@
-- <a href="#feature">功能特性</a>
-	+ <a href="#loadstra">加载策略</a>
-	+ <a href="#import">引用属性</a>
-	+ <a href="#param">参数化属性</a>
-	+ <a href="#typeconvert">类型转换</a>
-	+ <a href="#variextend">变量扩展</a>
-	+ <a href="#reload">加载和热加载</a>
-	+ <a href="#access">可访问性和可变性</a>
-	+ <a href="#debug">程序调试</a>
-	+ <a href="#forbit">禁用功能</a>
-	+ <a href="#factory">配置工厂</a>
-	+ <a href="#xml">XML支持</a>
-	+ <a href="#event">事件支持</a>
-	+ <a href="#singleton">单例</a>
+- <a href="#">功能特性</a>
+	+ <a href="#user-content-加载策略">加载策略</a>
+	+ <a href="#user-content-引用属性">引用属性</a>
+	+ <a href="#user-content-参数化属性">参数化属性</a>
+	+ <a href="#user-content-类型转换">类型转换</a>
+	+ <a href="#user-content-变量扩展">变量扩展</a>
+	+ <a href="#user-content-加载和热加载">加载和热加载</a>
+	+ <a href="#user-content-可访问性和可变性">可访问性和可变性</a>
+	+ <a href="#user-content-程序调试">程序调试</a>
+	+ <a href="#user-content-禁用功能">禁用功能</a>
+	+ <a href="#user-content-配置工厂">配置工厂</a>
+	+ <a href="#user-content-xml支持">XML支持</a>
+	+ <a href="#user-content-事件支持">事件支持</a>
+	+ <a href="#user-content-单例">单例</a>
   
 
   
@@ -569,8 +569,8 @@ assertNull("mypass2", cfg.password());
   
 通过这种方式，你就可以选择使用哪个环境的配置。  
   
-###重加载和热重载  
-owner 支持程序重加载，也支持自动热重载。实现热重载有两种方式：同步和异步。  
+###加载和热加载  
+owner 支持程序重加载，也支持自动热加载。实现热加载有两种方式：同步和异步。  
   
 #####程序化重加载  
 你可以手动要求配置对象执行加载，这可以通过 Reloadable 来实现：  
@@ -588,7 +588,7 @@ cfg.reload() 会像对象初始化时一样重新加载所有属性，假如配�
   
 ![](http://owner.aeonbits.org/img/config-hierarchy.png)  
   
-#####自动热重载  
+#####自动热加载  
   
 你可以指定在配置文件被修改的情况下执行自动重加载属性值。  
   
@@ -603,7 +603,7 @@ interface MyConfig extends Config {
   
 你可以看到在上面的例子中我们在接口层面上指定了 @HotReload 注解。  
   
-热重载只能作用在文件系统 URL 上，就是说你可以在这几种 URL 上让它工作：  
+热加载只能作用在文件系统 URL 上，就是说你可以在这几种 URL 上让它工作：  
   
 1. file:path/to/your.properties：  基于文件系统的URL  
 2. jar:file:path/to/some.jar!/path/to/your.properties：  本地文件系统中包含properties文件的jar文件  
@@ -783,7 +783,7 @@ cfg.store(new FileOutputStream(tmp), "no comments");
   
 正如你看到的，Accessible  不局限于 getProperty() ，它还提供了 list()、store()等操作。  
   
-###调试  
+###程序调试  
 在 owner API 中我们保留了对 properties 文件的调试方式。  
   
 ####toString() 方法  
