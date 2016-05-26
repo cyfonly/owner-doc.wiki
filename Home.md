@@ -14,24 +14,24 @@ owner 是个超轻量 java 库（jar包）， 旨在摒弃 properties 文件的�
 #目录
 - [owner 是什么](https://github.com/cyfonly/owner/wiki/overview)
 - [安装](https://github.com/cyfonly/owner/wiki/install)
-	+ <a href="#maven">maven</a>
-	+ <a href="#java8">java 8</a>
+	+ [maven](https://github.com/cyfonly/owner/wiki/install#maven)
+	+ [java 8](https://github.com/cyfonly/owner/wiki/install#java8)
 - [基本用法](https://github.com/cyfonly/owner/wiki/basic_usage)
-	+ <a href="#mapping">映射机制</a>
-	+ <a href="#useconfig">使用 Config 对象</a>
-	+ <a href="#useano">使用 @DefaultValue 和 @Key 注解</a>
-	+ <a href="#notdefi">未定义属性</a>
+	+ [映射机制](https://github.com/cyfonly/owner/wiki/basic_usage#mapping)
+	+ [使用 Config 对象](https://github.com/cyfonly/owner/wiki/basic_usage#useconfig)
+	+ [使用 @DefaultValue 和 @Key 注解](https://github.com/cyfonly/owner/wiki/basic_usage#useano)
+	+ [未定义属性](https://github.com/cyfonly/owner/wiki/basic_usage#notdefi)
 - [功能特性](https://github.com/cyfonly/owner/wiki/features)
-	+ <a href="#loadstra">加载策略</a>
-	+ <a href="#import">引用属性</a>
-	+ <a href="#param">参数化属性</a>
-	+ <a href="#typeconvert">类型转换</a>
-	+ <a href="#variextend">变量扩展</a>
-	+ <a href="#reload">加载和热加载</a>
-	+ <a href="#access">可访问性和可变性</a>
-	+ <a href="#debug">程序调试</a>
-	+ <a href="#forbit">禁用功能</a>
-	+ <a href="#factory">配置工厂</a>
-	+ <a href="#xml">XML支持</a>
-	+ <a href="#event">事件支持</a>
-	+ <a href="#singleton">单例</a>
+	+ [加载策略](https://github.com/cyfonly/owner/wiki/features#loadstra)
+	+ [引用属性](https://github.com/cyfonly/owner/wiki/features#import)
+	+ [参数化属性](https://github.com/cyfonly/owner/wiki/features#param)
+	+ [类型转换](https://github.com/cyfonly/owner/wiki/features#typeconvert)
+	+ [变量扩展](https://github.com/cyfonly/owner/wiki/features#variextend)
+	+ [加载和热加载](https://github.com/cyfonly/owner/wiki/features#reload)
+	+ [可访问性和可变性](https://github.com/cyfonly/owner/wiki/features#access)
+	+ [程序调试](https://github.com/cyfonly/owner/wiki/features#debug)
+	+ [禁用功能](https://github.com/cyfonly/owner/wiki/features#forbit)
+	+ [配置工厂](https://github.com/cyfonly/owner/wiki/features#factory)
+	+ [XML支持](https://github.com/cyfonly/owner/wiki/features#xml)
+	+ [事件支持](https://github.com/cyfonly/owner/wiki/features#event)
+	+ [单例](https://github.com/cyfonly/owner/wiki/features#singleton)
