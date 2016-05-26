@@ -40,7 +40,7 @@ owner API 支持一系列功能，如下：
 
 新特性的开发不希望将已有特性变得复杂，版本的向后兼容也在我们的目标当中。
 
-###<a id="loadstra">加载策略</a>
+###<a id="loadstra" href="#loadstra">加载策略</a>
 properties 文件和映射接口的关联是通过 owner API 匹配类名和文件名（.properties）来实现的，当然这个逻辑是可以根通过一些额外的注解来实现用户个性化的需求。
 ```
 @Sources({ "file:~/.myapp.config", 
