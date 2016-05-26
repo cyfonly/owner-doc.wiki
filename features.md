@@ -1,3 +1,21 @@
+- <a href="#feature">功能特性</a>
+	+ <a href="#loadstra">加载策略</a>
+	+ <a href="#import">引用属性</a>
+	+ <a href="#param">参数化属性</a>
+	+ <a href="#typeconvert">类型转换</a>
+	+ <a href="#variextend">变量扩展</a>
+	+ <a href="#reload">加载和热加载</a>
+	+ <a href="#access">可访问性和可变性</a>
+	+ <a href="#debug">程序调试</a>
+	+ <a href="#forbit">禁用功能</a>
+	+ <a href="#factory">配置工厂</a>
+	+ <a href="#xml">XML支持</a>
+	+ <a href="#event">事件支持</a>
+	+ <a href="#singleton">单例</a>
+
+
+
+
 <a id="feature"></a>  
 
 > 简单的事情就应该是简单的，复杂的事情就应该是可能的。  
