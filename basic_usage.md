@@ -8,6 +8,7 @@
   
 
 要使用 owner API，你需要先定义一个与 properties 文件相关联的 java 接口类。  
+  
 假设你定义的 properties 文件名字为 ServerConfig.properties：
 ```
 port=80
