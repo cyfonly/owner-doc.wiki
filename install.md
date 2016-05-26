@@ -1,7 +1,7 @@
   
 - <a href="#">安装</a>
-	+ <a href="#maven">maven</a>
-	+ <a href="#java8">java 8</a>  
+	+ <a href="#user-content-maven">maven</a>
+	+ <a href="#user-content-java-8">java 8</a>  
   
   
   
