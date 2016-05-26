@@ -1,9 +1,10 @@
   
 - <a href="#">基本用法</a>
-	+ <a href="#mapping">映射机制</a>
-	+ <a href="#useconfig">使用 Config 对象</a>
-	+ <a href="#useano">使用 @DefaultValue 和 @Key 注解</a>
-	+ <a href="#notdefi">未定义属性</a>  
+	+ <a href="#user-content-映射机制">映射机制</a>
+	+ <a href="#user-content-使用-config-对象">使用 Config 对象</a>
+	+ <a href="#user-content-使用-defaultvalue-和-key-注解">使用 @DefaultValue 和 @Key 注解</a>
+	+ <a href="#user-content-未定义属性">未定义属性</a>  
+  
   
 
 要使用 owner API，你需要先定义一个与 properties 文件相关联的 java 接口类。  
